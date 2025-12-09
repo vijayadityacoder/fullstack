@@ -1,0 +1,203 @@
+[{
+  "fullName": "Rahul Sharma",
+  "email": "rahul@example.com",
+  "password": "123456",
+  "phoneNumber": "9876510000",
+  "addressLine": "Vijay Nagar",
+  "city": "Indore",
+  "state": "Madhya Pradesh",
+  "pincode": "452010"
+},
+  {
+    "fullName": "Sneha Verma",
+    "email": "sneha@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510001",
+    "addressLine": "Bhawarkuan",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "pincode": "452001"
+  },
+  {
+    "fullName": "Amit Patel",
+    "email": "amit@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510002",
+    "addressLine": "Nipania",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "pincode": "452016"
+  },
+  {
+    "fullName": "Priya Gupta",
+    "email": "priya@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510003",
+    "addressLine": "Khajrana",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "pincode": "452016"
+  },
+  {
+    "fullName": "Rohan Malhotra",
+    "email": "rohan@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510004",
+    "addressLine": "Bandra West",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400050"
+  },
+  {
+    "fullName": "Ishita Mehra",
+    "email": "ishita@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510005",
+    "addressLine": "Andheri East",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400059"
+  },
+  {
+    "fullName": "Karan Joshi",
+    "email": "karan@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510006",
+    "addressLine": "Powai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400076"
+  },
+  {
+    "fullName": "Nidhi Singh",
+    "email": "nidhi@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510007",
+    "addressLine": "Navrangpura",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380009"
+  },
+  {
+    "fullName": "Vikram Rao",
+    "email": "vikram@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510008",
+    "addressLine": "Satellite Road",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380015"
+  },
+  {
+    "fullName": "Simran Kapoor",
+    "email": "simran@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510009",
+    "addressLine": "Vasant Kunj",
+    "city": "Delhi",
+    "state": "Delhi",
+    "pincode": "110070"
+  },
+  {
+    "fullName": "Arjun Bhatia",
+    "email": "arjun@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510010",
+    "addressLine": "Connaught Place",
+    "city": "Delhi",
+    "state": "Delhi",
+    "pincode": "110001"
+  },
+  {
+    "fullName": "Pooja Jain",
+    "email": "pooja@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510011",
+    "addressLine": "Dwarka Sector 10",
+    "city": "Delhi",
+    "state": "Delhi",
+    "pincode": "110075"
+  },
+  {
+    "fullName": "Ritesh Yadav",
+    "email": "ritesh@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510012",
+    "addressLine": "CG Road",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380009"
+  },
+  {
+    "fullName": "Ananya Roy",
+    "email": "ananya@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510013",
+    "addressLine": "Malviya Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "pincode": "302017"
+  },
+  {
+    "fullName": "Harsh Agarwal",
+    "email": "harsh@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510014",
+    "addressLine": "Khajrana",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "pincode": "452016"
+  },
+  {
+    "fullName": "Tanvi Sethi",
+    "email": "tanvi@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510015",
+    "addressLine": "Whitefield",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "560066"
+  },
+  {
+    "fullName": "Gaurav Mishra",
+    "email": "gaurav@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510016",
+    "addressLine": "Koramangala",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "560095"
+  },
+  {
+    "fullName": "Neha Kulkarni",
+    "email": "neha@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510017",
+    "addressLine": "Aundh",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "pincode": "411007"
+  },
+  {
+    "fullName": "Kabir Khan",
+    "email": "kabir@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510018",
+    "addressLine": "Jayanagar",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "pincode": "560011"
+  },
+  {
+    "fullName": "Aisha Siddiqui",
+    "email": "aisha@example.com",
+    "password": "123456",
+    "phoneNumber": "9876510019",
+    "addressLine": "Goregaon East",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400063"
+  }
+
+
+]
